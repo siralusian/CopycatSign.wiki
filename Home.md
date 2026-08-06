@@ -1,1 +1,3 @@
-Welcome to the CopycatSign wiki!
+# CopycatSign – Wiki
+
+**[🇩🇪 Deutsch](Deutsch)** — **[🇬🇧 English](English)**

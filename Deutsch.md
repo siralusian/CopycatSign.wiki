@@ -14,6 +14,7 @@ Entity-basierte Gemälde-Mods dabei zerstört/ausgestoßen zu werden. Kurz-Refer
 - [Dicke ändern](#dicke-ändern)
 - [Position/Tiefe ändern](#positiontiefe-ändern)
 - [Eigenes Bild hochladen](#eigenes-bild-hochladen)
+- [Bereits hochgeladenes Bild wiederverwenden](#bereits-hochgeladenes-bild-wiederverwenden)
 - [Create-Kompatibilität](#create-kompatibilität)
 
 ## Ein Schild platzieren
@@ -74,6 +75,13 @@ Reihenfolge.
 
 Der Server begrenzt außerdem, wie weit du vom Schild entfernt sein darfst, während du es bearbeitest
 (max. 8 Blöcke).
+
+## Bereits hochgeladenes Bild wiederverwenden
+
+Statt jedes Mal eine neue Datei hochzuladen, öffnet der Galerie-Button im Editor ein durchsuchbares
+Raster aller bisher hochgeladenen Bilder. Ein Klick wendet das gewählte Bild sofort an – die
+Vorschau aktualisiert sich direkt, aufgelöst über denselben Client-Textur-Cache, den auch die
+Schild-Darstellung selbst nutzt.
 
 ## Create-Kompatibilität
 

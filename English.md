@@ -14,6 +14,7 @@ like entity-based picture mods. For a quick reference see the
 - [Changing thickness](#changing-thickness)
 - [Changing position/depth](#changing-positiondepth)
 - [Uploading your own image](#uploading-your-own-image)
+- [Reusing an already-uploaded image](#reusing-an-already-uploaded-image)
 - [Create compatibility](#create-compatibility)
 
 ## Placing a sign
@@ -70,6 +71,13 @@ cycle and the editor share the "empty hand" gesture; see the next section for th
    separate save button needed.
 
 The server also limits how far you can be from the sign while editing it (max. 8 blocks).
+
+## Reusing an already-uploaded image
+
+Instead of uploading a new file every time, click the gallery button in the editor to browse every
+picture uploaded so far in a searchable grid. Picking one applies it immediately — the preview
+updates right away, resolved through the same client-side texture cache the sign rendering itself
+uses.
 
 ## Create compatibility
 
